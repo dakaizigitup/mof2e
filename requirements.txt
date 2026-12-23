@@ -75,7 +75,7 @@ packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_
 palettable==3.3.3
 pandas @ file:///home/conda/feedstock_root/build_artifacts/pandas_1759265530216/work
 pillow @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pillow_1758208668/work
-platformdirs==4.5.0
+platformdirs==4.12.4
 plotly==6.3.1
 propcache==0.4.1
 protobuf==6.33.0
